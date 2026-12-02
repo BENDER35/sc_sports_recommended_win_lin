@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+628fd9be2b3ac589804a9fe77361d9a41dbe804c7e870b7fd84fb23d081f2385  sc_sports_recommended_win_lin_v1.0.0.zip
+4b8f259b9cdad8d53d9587fc317d2433b574bb9b7250f7ea2d50ab024f89b174  install_sports_recommended.ps1
